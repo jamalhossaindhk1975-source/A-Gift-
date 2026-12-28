@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#180d25">
+<title>A New Year Surprise</title>
+<style>
+:root{--cream:#fff4e9;--pink:#ffb9d0;--gold:#f6d58b}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Georgia,'Times New Roman',serif;color:var(--cream)}
+body{min-height:100vh;overflow-x:hidden;background:radial-gradient(ellipse at 50% 18%,#fff0f3 0%,#f7cbd5 38%,#d99aaa 72%,#a96f7e 100%);display:grid;place-items:center;padding:26px 14px}
+body:before,body:after{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(2px 2px at 12% 18%,#fff 45%,transparent 55%),radial-gradient(1px 1px at 78% 14%,#d9ad70 45%,transparent 55%),radial-gradient(2px 2px at 88% 72%,#fff 45%,transparent 55%),radial-gradient(1px 1px at 24% 80%,#b77b68 45%,transparent 55%),radial-gradient(1px 1px at 55% 45%,#fff 45%,transparent 55%);background-size:330px 300px;opacity:.65;animation:twinkle 5s ease-in-out infinite alternate}
+body:after{transform:translateY(40px);opacity:.25;animation-delay:2s}
+@keyframes twinkle{to{opacity:.95;transform:translateY(-8px)}}
+.card{width:min(760px,100%);text-align:center;padding:clamp(22px,5vw,48px) clamp(16px,4vw,42px);border:1px solid #c99a7355;border-radius:30px;background:linear-gradient(145deg,#fffaf4cc,#fff0f3aa);box-shadow:0 24px 90px #8b526044,inset 0 1px #ffffffaa;backdrop-filter:blur(8px);position:relative;z-index:1}
+.kicker{letter-spacing:.28em;text-transform:uppercase;font:11px/1.5 Arial,sans-serif;color:#9b6870}
+h1{font-size:clamp(38px,8vw,70px);line-height:1.02;font-weight:normal;margin:13px 0 8px;color:#754b56;text-shadow:0 3px 24px #d9ad7055}
+h1 span{display:block;color:#b87983;font-style:italic}
+.subtitle{font:13px Arial,sans-serif;letter-spacing:.13em;color:#946a70;margin:16px 0 8px}
+.stage{position:relative;margin:0 auto;width:min(570px,100%);height:clamp(285px,57vw,410px);display:grid;place-items:center}
+.bouquet{width:100%;height:100%;filter:drop-shadow(0 15px 18px #08061188);animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-7px)}}
+.message{max-width:570px;margin:0 auto;color:#704c55;font-size:clamp(16px,2.5vw,19px);line-height:1.75}
+.signature{margin-top:20px;color:#a87945;font-style:italic;font-size:20px}
+button{margin-top:28px;border:1px solid #ffe2eb88;border-radius:999px;padding:15px 27px;background:linear-gradient(120deg,#f6b6cb,#f5d69b);color:#381b32;font-weight:bold;letter-spacing:.06em;font-size:13px;cursor:pointer;box-shadow:0 8px 28px #f3a9c333;transition:transform .2s,box-shadow .2s}
+button:hover{transform:translateY(-2px);box-shadow:0 12px 34px #f3a9c355}
+.hidden{display:none}
+.reveal{animation:rise .8s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.note{font:11px Arial,sans-serif;color:#946a70aa;margin-top:20px;letter-spacing:.08em}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="kicker">A little surprise, made with love</div>
+  <section id="intro">
+    <h1>For someone <span>extraordinary</span></h1>
+    <p class="subtitle">A NEW YEAR SURPRISE IS WAITING</p>
+    <p class="message">Some surprises are better when you open them yourself.<br>Ready for yours?</p>
+    <button id="openBtn">OPEN YOUR SURPRISE ✨</button>
+  </section>
+  <section id="gift" class="hidden">
+    <div class="kicker">For every beautiful moment ahead</div>
+    <h1>Happy New Year,<span>my love ♡</span></h1>
+    <p class="subtitle">A BOUQUET OF LILIES — JUST FOR YOU</p>
+    <div class="stage">
+      <svg class="bouquet" viewBox="0 0 600 420" role="img" aria-label="A colourful bouquet of white, pink, orange, yellow, red and purple lilies wrapped in soft blush paper">
+        <defs>
+          <linearGradient id="wrap" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4c6c8"/><stop offset="1" stop-color="#9e647e"/></linearGradient>
+          <linearGradient id="stem" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a7bd83"/><stop offset="1" stop-color="#385c4c"/></linearGradient>
+          <radialGradient id="white"><stop stop-color="#fffef5"/><stop offset="1" stop-color="#e9d9d5"/></radialGradient>
+          <radialGradient id="pink"><stop stop-color="#fff0f4"/><stop offset=".65" stop-color="#f49ab8"/><stop offset="1" stop-color="#bd527e"/></radialGradient>
+          <radialGradient id="orange"><stop stop-color="#ffe8a5"/><stop offset=".65" stop-color="#f89a43"/><stop offset="1" stop-color="#c84e35"/></radialGradient>
+          <radialGradient id="yellow"><stop stop-color="#fff7bf"/><stop offset=".7" stop-color="#f4d45f"/><stop offset="1" stop-color="#c79b32"/></radialGradient>
+          <radialGradient id="red"><stop stop-color="#ffc2b0"/><stop offset=".65" stop-color="#df596b"/><stop offset="1" stop-color="#8e294f"/></radialGradient>
+          <radialGradient id="purple"><stop stop-color="#f6d8f3"/><stop offset=".65" stop-color="#bd8bc9"/><stop offset="1" stop-color="#704b91"/></radialGradient>
+          <g id="lily">
+            <g fill="currentColor" stroke="#ffffff55" stroke-width="1.5">
+              <ellipse rx="18" ry="58" cy="-34" transform="rotate(0)"/>
+              <ellipse rx="18" ry="58" cy="-34" transform="rotate(60)"/>
+              <ellipse rx="18" ry="58" cy="-34" transform="rotate(120)"/>
+              <ellipse rx="18" ry="58" cy="-34" transform="rotate(180)"/>
+              <ellipse rx="18" ry="58" cy="-34" transform="rotate(240)"/>
+              <ellipse rx="18" ry="58" cy="-34" transform="rotate(300)"/>
+            </g>
+            <circle r="10" fill="#d99c42"/>
+            <g stroke="#8c583c" stroke-width="2" stroke-linecap="round"><path d="M0 0L-5 -29M0 0L7 -32M0 0L18 -24M0 0L-18 -23M0 0L4 -39"/></g>
+            <g fill="#f7d58b"><circle cx="-5" cy="-29" r="3"/><circle cx="7" cy="-32" r="3"/><circle cx="18" cy="-24" r="3"/><circle cx="-18" cy="-23" r="3"/><circle cx="4" cy="-39" r="3"/></g>
+          </g>
+        </defs>
+        <!-- stems and leaves -->
+        <g fill="none" stroke="url(#stem)" stroke-width="5" stroke-linecap="round">
+          <path d="M300 190Q280 270 300 360"/><path d="M245 165Q250 260 290 355"/><path d="M355 160Q345 260 310 355"/><path d="M190 205Q225 280 285 360"/><path d="M410 205Q370 285 315 360"/><path d="M300 150Q300 255 300 360"/>
+        </g>
+        <g fill="#718f69" stroke="#b2c79a" stroke-width="1">
+          <path d="M280 280Q220 225 205 250Q228 292 280 280Z"/><path d="M315 290Q370 230 395 253Q370 300 315 290Z"/>
+          <path d="M275 320Q220 285 210 310Q239 342 275 320Z"/><path d="M323 325Q375 285 390 312Q362 344 323 325Z"/>
+          <path d="M295 250Q260 205 244 215Q258 252 295 250Z"/><path d="M310 245Q342 195 360 210Q346 248 310 245Z"/>
+        </g>
+        <!-- lily heads -->
+        <g transform="translate(300 112) scale(.92)" style="color:url(#white)"><use href="#lily"/></g>
+        <g transform="translate(220 145) rotate(-18) scale(.78)" style="color:url(#pink)"><use href="#lily"/></g>
+        <g transform="translate(382 145) rotate(18) scale(.82)" style="color:url(#orange)"><use href="#lily"/></g>
+        <g transform="translate(166 205) rotate(-28) scale(.68)" style="color:url(#yellow)"><use href="#lily"/></g>
+        <g transform="translate(438 205) rotate(28) scale(.68)" style="color:url(#red)"><use href="#lily"/></g>
+        <g transform="translate(265 205) rotate(-8) scale(.66)" style="color:url(#purple)"><use href="#lily"/></g>
+        <g transform="translate(340 205) rotate(12) scale(.66)" style="color:url(#pink)"><use href="#lily"/></g>
+        <!-- wrapping -->
+        <path d="M185 230Q300 270 415 230L350 390Q300 410 250 390Z" fill="url(#wrap)" opacity=".93" stroke="#f7d9df" stroke-width="2"/>
+        <path d="M185 230Q245 275 300 275Q355 275 415 230L350 390Q300 410 250 390Z" fill="#ffffff18"/>
+        <path d="M250 320Q300 350 350 320L330 390Q300 402 270 390Z" fill="#f8d5d7" opacity=".55"/>
+        <path d="M300 348Q260 320 248 346Q258 375 300 378Q342 375 352 346Q340 320 300 348Z" fill="#b35f7c" stroke="#f5d0d8" stroke-width="2"/>
+        <path d="M300 350Q285 385 272 405M300 350Q315 385 328 405" fill="none" stroke="#f0c4d0" stroke-width="8" stroke-linecap="round"/>
+        <g fill="#fff1df"><circle cx="122" cy="120" r="3"/><circle cx="478" cy="100" r="3"/><circle cx="470" cy="280" r="2"/><circle cx="125" cy="270" r="2"/></g>
+      </svg>
+    </div>
+    <p class="message">May this new year bring you countless reasons to smile, peaceful days, beautiful memories, and dreams that slowly turn into reality. I hope life stays gentle with you, and that you always feel loved, appreciated, and special.</p>
+    <p class="signature">With all my love, always. ♡</p>
+    <button id="againBtn">READ IT AGAIN ✨</button>
+  </section>
+  <div class="note">MADE ESPECIALLY FOR YOU · 2027</div>
+</main>
+<script>
+const intro=document.getElementById('intro'),gift=document.getElementById('gift');
+document.getElementById('openBtn').addEventListener('click',()=>{intro.classList.add('hidden');gift.classList.remove('hidden');gift.classList.add('reveal');window.scrollTo({top:0,behavior:'smooth'});});
+document.getElementById('againBtn').addEventListener('click',()=>{gift.classList.add('hidden');intro.classList.remove('hidden');intro.classList.add('reveal');});
+</script>
+</body>
+</html>
